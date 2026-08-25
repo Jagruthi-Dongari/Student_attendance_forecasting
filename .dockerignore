@@ -1,0 +1,13 @@
+.git
+.gitignore
+.env
+.env.*
+.venv
+venv
+__pycache__
+*.py[cod]
+*.log
+backend/data/*.xlsx
+frontend/static/uploads/profiles/*
+Dockerfile
+docker-compose*.yml

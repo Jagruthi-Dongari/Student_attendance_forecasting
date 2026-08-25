@@ -1,0 +1,19 @@
+# Web API and authentication
+Flask==3.1.1
+Werkzeug==3.1.8
+python-dotenv==1.1.1
+gunicorn==23.0.0
+
+# Database
+SQLAlchemy==2.0.43
+PyMySQL==1.1.1
+cryptography==50.0.0
+
+# Data processing and forecasting
+pandas==2.2.3
+numpy==2.2.6
+statsmodels==0.14.6
+scikit-learn==1.6.1
+
+# Excel data import scripts
+openpyxl==3.1.5
